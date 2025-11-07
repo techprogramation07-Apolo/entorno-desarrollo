@@ -12,3 +12,5 @@
 - Live Preview
 - Spanish Language Pack for Visual Studio Code
 - vscode-icons-mac 
+- Otra 
+- Y otras
