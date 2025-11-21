@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre Tablas</title>
+    <link rel="stylesheet" href="../css/06suave.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .ta {
+            border-spacing: 4.5px;
+            text-align: center;
+        }
+
+        .cap {
+            border: .15rem solid rgb(0, 0, 0);
+            color: white;
+            background-color: rgb(53, 53, 173);
+        }
+
+        .th,
+        .thtr,
+        .thth {
+            border: .15rem solid rgb(0, 0, 0);
+            background-color: rgb(0, 0, 120);
+            color: white;
+        }
+
+        .tb,
+        .tbtr,
+        .tbth {
+            border: .15rem solid rgb(0, 0, 0);
+            background-color: rgb(0, 0, 200);
+            color: white;
+        }
+
+        .tbtd {
+            border: 0.15rem solid rgb(0, 0, 0);
+            background-color: rgb(56, 56, 252);
+            color: white;
+        }
+
+        .tf,
+        .tftr,
+        .tftd {
+            border: .15rem solid rgb(0, 0, 0);
+            background-color: rgb(2, 57, 129);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html" class="link-home"><svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640" class="icon-home"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                    <path
+                        d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z" />
+                </svg></a>
+        </nav>
+    </header>
+    <h1>Html y sus tablas</h1>
+    <table class="ta">
+        <caption class="cap">Animales en peligro de extincion</caption>
+        <thead class="th">
+            <tr class="thtr">
+                <th scope="col" class="thth">Nombre</th>
+                <th scope="col" class="thth">Actualidad</th>
+                <th scope="col" class="thth">Prevision 2010</th>
+                <th scope="col" class="thth">Prevision 2020</th>
+            </tr>
+        </thead>
+        <tbody class="tb">
+            <tr class="tbtr">
+                <th scope="row" class="tbth">Ballena</th>
+                <td class="tbtd">6000</td>
+                <td class="tbtd">4000</td>
+                <td class="tbtd">2000</td>
+            </tr>
+            <tr class="tbtr">
+                <th scope="row" class="tbth">Oso Pardo</th>
+                <td class="tbtd">50</td>
+                <td colspan="2" rowspan="2" class="tbtd">0</td>
+            </tr>
+            <tr class="tbtr">
+                <th scope="row" class="tbth">Lince</th>
+                <td class="tbtd">10</td>
+            </tr>
+            <tr class="tbtr">
+                <th scope="row" class="tbth">Tigre</th>
+                <td class="tbtd">300</td>
+                <td colspan="2" class="tbtd">210</td>
+            </tr>
+        </tbody>
+        <tfoot class="tf">
+            <tr class="tftr">
+                <td colspan="4" class="tftd">pruebas con Class</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <table>
+        <caption>temperaturas <time datetime="2025/10/28">2025/10/28</time></caption>
+        <thead>
+            <tr>
+                <th scope="col" id="c1">Ciudad</th>
+                <th scope="col" id="c2">Maxima</th>
+                <th scope="col" id="c3">Minima</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row" headers="c1" id="zgz">Zaragoza</th>
+                <td headers="2">20</td>
+                <td headers="c3">9</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1" id="hus">Huesca</th>
+                <td headers="c2">19</td>
+                <td headers="c3">11</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1" id="mad">Madrid</th>
+                <td headers="c2">23</td>
+                <td headers="c3">7</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1" id="se">Sevilla</th>
+                <td headers="c2">26</td>
+                <td headers="c3">15</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1" id="log">Logroño</th>
+                <td headers="c2">19</td>
+                <td headers="c3">7</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Datos proporcionados por AEMET</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <table>
+        <caption>A test table with merged cells <time datetime="2025/10/28"></time></caption>
+        <thead>
+            <tr>
+                <th scope="col" id="c1" rowspan="2"></th>
+                <th scope="col" id="c23" colspan="2">Average</th>
+                <th scope="col" id="c4" rowspan="2">Red eyes</th>
+            </tr>
+            <tr>
+                <th scope="col" headers="c23" id="h">height</th>
+                <th scope="col" headers="c23" id="w">weight</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row" headers="c1">Males</th>
+                <td headers="c23 h">1.9</td>
+                <td headers="c23 w">0.003</td>
+                <td headers="c4">40%</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1">Females</th>
+                <td headers="c23 h">1.7</td>
+                <td headers="c23 w">0.002</td>
+                <td headers="c4">43%</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <table>
+        <thead>
+            <tr>
+                <th scope="col" class="thth" id="c1">Studen Name</th>
+                <th scope="col" class="thth" id="c2">Studen Reg No.</th>
+                <th scope="col" class="thth" id="c3">Subject Name</th>
+                <th scope="col" class="thth" id="c4">Obtained Marks</th>
+                <th scope="col" class="thth" id="c5">Total Marks</th>
+                <th scope="col" class="thth" id="c6">Average Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="tbtd" headers="c1" rowspan="3">Alan</td>
+                <td class="tbtd" headers="c2" rowspan="3">Std-01</td>
+                <td class="tbtd" headers="c3">Math</td>
+                <td class="tbtd" headers="c4">50.00</td>
+                <td class="tbtd" headers="c5" rowspan="3">150.00</td>
+                <td class="tbtd" headers="c6" rowspan="3">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Physics</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Chemistry</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c1" rowspan="3">Scostt</td>
+                <td class="tbtd" headers="c2" rowspan="3">Std-01</td>
+                <td class="tbtd" headers="c3">Math</td>
+                <td class="tbtd" headers="c4">50.00</td>
+                <td class="tbtd" headers="c5" rowspan="3">150.00</td>
+                <td class="tbtd" headers="c6" rowspan="3">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Physics</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Chemistry</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c1" rowspan="3">John</td>
+                <td class="tbtd" headers="c2" rowspan="3">Std-01</td>
+                <td class="tbtd" headers="c3">Math</td>
+                <td class="tbtd" headers="c4">50.00</td>
+                <td class="tbtd" headers="c5" rowspan="3">150.00</td>
+                <td class="tbtd" headers="c6" rowspan="3">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Physics</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+            <tr>
+                <td class="tbtd" headers="c3">Chemistry</td>
+                <td class="tbtd" headers="c4">50.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <table>
+        <caption>Tabla comparativa de las caracteristicas tecnicas de los reporductores MP3 <time
+                datetime="2025/10/28"></time></caption>
+        <thead>
+            <tr>
+                <th scope="col" id="c1"></th>
+                <th scope="col" id="c234" colspan="3"><img src="../assets/img/reproductor-de-mp3 blanco.png"
+                        alt=" reproductor-de-mp3 blanco" height="40px" width="40px"><img
+                        src="../assets/img/reproductor-de-mp3 negro.png" alt="reproductor-de-mp3 negro" height="40px"
+                        width="40px"><br>MP3 mini</th>
+                <th scope="col" id="c56" colspan="2"><img src="../assets/img/reproductor-de-mp3 blanco.png"
+                        alt=" reproductor-de-mp3 blanco" height="60px" width="60px"><img
+                        src="../assets/img/reproductor-de-mp3 negro.png" alt="reproductor-de-mp3 negro" height="60px"
+                        width="60px"><br>MP3 grande</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row" headers="c1">Capacidad de almacenamiento</th>
+                <td headers="c234">4GB (1000)canciones</td>
+                <td headers="c234">8GB (2000)canciones</td>
+                <td headers="c234">16GB (4000)canciones</td>
+                <td headers="c56">30GB (7500)canciones</td>
+                <td headers="c56">80GB (20000)canciones</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1">Colores</th>
+                <td headers="c234">Blanco</td>
+                <td headers="c234">
+                    <ul>
+                        <li>Gris</li>
+                        <li>Verde</li>
+                        <li>Azul</li>
+                        <li>Rosa</li>
+                    </ul>
+                </td>
+                <td headers="c234">Gris</td>
+                <td headers="c56" colspan="2">
+                    <ul>
+                        <li>Blanco</li>
+                        <li>Gris</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1">Pantalla</th>
+                <td headers="c234" colspan="3">LCD de 3 cm (diagonal) con retroiluminacion</td>
+                <td headers="c56" colspan="2">LCD de 6 cm (diagonal) con retroiluminacion</td>
+            </tr>
+            <tr>
+                <th scope="row" headers="c1" rowspan="2">Tiempo de carga</th>
+                <td headers="c234" rowspan="2" colspan="3">Unas 3 horas</td>
+                <td headers="c56" colspan="2">Unas 4 horas</td>
+            </tr>
+            <tr>
+                <td headers="c56" colspan="2">Unas 2 horas para alcanzar el 80% de la capacidad</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

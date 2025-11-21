@@ -1,0 +1,30 @@
+thead th{
+    background-color: blueviolet;
+    border: 0.15rem solid black;
+}
+tbody td{
+    background-color: rgb(220, 145, 255);
+    border: 0.15rem solid black;
+}
+tbody th{
+    background-color: rgb(200, 145, 255);
+    border: 0.15rem solid black;
+}
+thead td{
+    background-color: rgb(220, 145, 255);
+    border: 0.15rem solid black;
+}
+caption{
+    border: .15rem solid black;
+    background-color: rgb(150, 125, 255);
+}
+th{
+    border: .15rem solid black;
+}
+table{
+    border: .15rem solid black;
+}
+tfoot td{
+    border: .15rem solid black;
+    background-color: rgb(190, 160, 255);
+}

@@ -1,0 +1,66 @@
+:root {
+    --color-link: #148c05;
+    --color-text-gold: #d5b604;
+    --color-text-reddark: #aa0000;
+    --text-center: center;
+    --display-block: block;
+}
+
+h2 {
+    color: var()
+}
+
+h1{
+    color: #000000;
+    text-align: var(--text-center);
+    margin: auto;
+    padding: auto;
+}
+
+li{
+    color: #000000;
+}
+
+p, ol{
+ color: var(--color-text-reddark);
+}
+
+
+
+
+
+
+/*
+body{
+    / Fondo azul muy oscuro (noche invernal) /
+
+    background-color: #0d1a2c; 
+    
+    / Simulación de estrellas/brillo con sombra de caja /
+
+    background-image: radial-gradient(rgb(255, 255, 255), rgba(164, 253, 9, 0.2) 2px, transparent 40px),
+                      radial-gradient(white, rgba(255, 3, 3, 0.15) 1px, transparent 30px),
+                      radial-gradient(white, rgba(255, 238, 1, 0.1) 0.5px, transparent 20px);
+    
+    / Posicionamiento y tamaño de las estrellas /
+
+    background-size: 400px 440px, 250px 300px, 120px 140px;
+    background-position: 1px 5px, 150px 270px, 27px 47px;
+    
+    / Estilo del texto /
+
+    font-family: 'Verdana', sans-serif;
+    color: var(--color-text-gold); 
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+
+    /
+    font-family: 'Arial', sans-serif;
+    color: var(--color-text-gold);
+    min-height: 100vh;  Asegura que el degradado cubra toda la altura de la vista 
+    margin: 0;
+    padding: 20px;
+    /
+}
+*/

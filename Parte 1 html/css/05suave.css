@@ -1,0 +1,16 @@
+li{
+    text-align: justify;
+    margin-block: .75rem;
+}
+dl{
+    text-align: justify;
+    margin-block: .75rem;
+}
+dt{
+    text-align: justify;
+    margin-block: .75rem;
+}
+
+body{
+    font-family:  Arial, Helvetica, sans-serif;
+}

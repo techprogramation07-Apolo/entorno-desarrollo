@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>En el mundo multimedia</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        @media (orientation: portrait) {
+  .video {
+    height: 70vh;  }
+}
+
+@media (min-width: clamp(400px, 50vw, 900px)) {
+  .box {
+    background: lightblue;  }
+}
+    </style>
+</head>
+
+<body>
+    <header class="box">
+        <nav>
+            <a href="../../index.html" class="link home"><svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640" class="icon-home"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                    <path
+                        d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z" />
+                </svg></a>
+        </nav>
+    </header>
+    <h1>Todo lo relacionado con el multimedia</h1>
+
+    <h2>Video</h2>
+    <video width="320" height="240" class="video" controls poster="" autoplay muted preload="" src="#">
+        <source src="#" type="video/webm">
+        <source src="#" type="video/mp4">
+        descargar si no es compatible <a href="#">pelicula</a>
+    </video>
+    <h2>video embebido</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/NunfNnd-T9A?si=Dcp-eD4EEtLfDQ9u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h2>Practica</h2>
+    <p>Hacer <a href="http://iandevlin.github.io/mdn/video-player-with-captions/" target="_blank">estó</a> con otro video </p>
+
+    <h2>audio</h2>
+    <audio src="#" controls>
+        <source src="#" type="audio/mpeg">
+        <source src="#" type="audio/ogg">
+        <source src="#" type="audio/wav">
+    </audio>
+</body>
+
+</html>

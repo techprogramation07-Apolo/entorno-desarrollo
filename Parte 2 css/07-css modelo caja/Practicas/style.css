@@ -1,0 +1,109 @@
+/* Basic type and text */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    border: solid 1rem rgba(0, 128, 0, 0.145);
+    border-radius: 5px;
+}
+
+body {
+    font: 1.2em / 1.5 system-ui;
+    width: clamp(480px, 70%, 1000px);
+    margin: 0 auto;
+    border: solid 1.5rem rgba(1, 178, 28, 0);
+  }
+  
+  h1 {
+    font-size: 2em;
+    cursor: pointer;
+  }
+
+  nav{
+    background-color: rgb(0, 128, 0);
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+
+  
+  h2 {
+    font-size: 1.5em;
+  }
+
+  section:not(#summary, #introduction) h2 + p::first-line{
+    font-weight: bolder;
+  }
+
+  section:not(#summary, #introduction) h2 + p{
+    column-count: 2;
+  }
+
+  a {
+    color: red;
+  }
+  
+  a:hover {
+    text-decoration: none;
+  }
+  
+  /* Nav menu */
+  
+  nav ul {
+    display: flex;
+    padding: 0;
+    list-style-type: none;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  
+  
+  ul > li a {
+    text-decoration: none;
+    color: black;
+    background-color: yellowgreen;
+    text-align: center;
+    padding: 10px;
+    display: block;
+  }
+  
+  ul > li a:hover, nav a:focus {
+    background-color: goldenrod;
+  }
+
+  li{
+    flex: 1;
+  }
+  
+  /* Intro and summary */
+  
+  .highlight {
+    margin-block: 20px;
+    background-color: darkslategray;
+    color: cornsilk;
+    padding: 20px;
+  }
+
+  .highlight p a{
+    color: yellow;
+  }
+  
+  .highlight a {
+    color: rgb(183, 0, 255);
+  }
+
+  .highlight a:hover {
+    text-decoration: none;
+  }
+  
+  
+  /* Footer */
+  
+   footer.highlight {
+    margin-top: 20px;
+    background-color: goldenrod;
+    text-shadow: 1px 1px 1px black;
+    color: cornsilk;
+  }

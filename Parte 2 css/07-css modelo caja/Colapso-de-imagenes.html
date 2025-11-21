@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <!--Márgenes de un elemento hijo y su primer o último hijo pueden colapsar con los márgenes del padre, si no hay padding, borde o contenido que los separe. (Probar)-->
+    <div class="colapso">
+        <h2>Colapsan los margenes</h2>
+        <div class="padre">
+            <div class="primer-hijo">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae beatae, vitae voluptate at alias nemo
+                ratione. Nobis, illum? Amet, eos! Debitis illo necessitatibus porro minima optio ullam iusto, labore
+                nulla.
+            </div>
+            <div class="ultimo-hijo">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quas neque rem aspernatur molestiae
+                distinctio officiis earum quis? Quisquam molestias et, illo nemo reprehenderit aliquid esse voluptas
+                iusto omnis eius.
+            </div>
+        </div>
+    </div>
+
+    <div class="colapso">
+        <h2>No colapsan por contenido</h2>
+        <div class="padre">
+            Holas texto del padre
+            <div class="primer-hijo">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae beatae, vitae voluptate at alias nemo
+                ratione. Nobis, illum? Amet, eos! Debitis illo necessitatibus porro minima optio ullam iusto, labore
+                nulla.
+            </div>
+            <div class="ultimo-hijo">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quas neque rem aspernatur molestiae
+                distinctio officiis earum quis? Quisquam molestias et, illo nemo reprehenderit aliquid esse voluptas
+                iusto omnis eius.
+            </div>
+        </div>
+    </div>
+
+    <div class="colapso">
+        <h2>No colapsan por padding</h2>
+        <p>siempre y cuando el padding lo tenga aplicado el padre</p>
+        <div class="padre p-p">
+
+            <div class="primer-hijo">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae beatae, vitae voluptate at alias nemo
+                ratione. Nobis, illum? Amet, eos! Debitis illo necessitatibus porro minima optio ullam iusto, labore
+                nulla.
+            </div>
+            <div class="ultimo-hijo">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quas neque rem aspernatur molestiae
+                distinctio officiis earum quis? Quisquam molestias et, illo nemo reprehenderit aliquid esse voluptas
+                iusto omnis eius.
+            </div>
+        </div>
+    </div>
+
+    <div class="colapso">
+        <h2>No colapsan por borde</h2>
+        <div class="padre b-p">
+
+            <div class="primer-hijo">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae beatae, vitae voluptate at alias nemo
+                ratione. Nobis, illum? Amet, eos! Debitis illo necessitatibus porro minima optio ullam iusto, labore
+                nulla.
+            </div>
+            <div class="ultimo-hijo">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quas neque rem aspernatur molestiae
+                distinctio officiis earum quis? Quisquam molestias et, illo nemo reprehenderit aliquid esse voluptas
+                iusto omnis eius.
+            </div>
+        </div>
+    </div>
+    </body>
+
+</html>

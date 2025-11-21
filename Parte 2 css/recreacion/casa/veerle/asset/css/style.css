@@ -1,0 +1,78 @@
+:root{
+    --bg-tutorials:rgb(146, 131, 168);
+    --hover-tutorials:rgba(107, 78, 150, 0.857);
+    --bg-article:rgb(22, 30, 36);
+    --bg-inspiration:rgb(255, 90, 145);
+    --bg-sidenotes:rgb(246, 242, 238);
+}
+
+
+ul{
+    list-style-type: none;
+    display: flex;
+}
+
+li > a{
+ text-decoration: none;
+}
+
+.logo{
+    background-color: rgb(246, 242, 238);
+}
+
+.logo1{
+    background-color: rgb(246, 242, 238);
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+
+.tu{
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+
+.tu:hover{
+    background: var(--hover-tutorials);
+    fill: white;
+}
+
+.ar{
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+.ar:hover{
+    background: var(--bg-article);
+    fill: white;
+}
+
+.ins{
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+.ins:hover{
+    background: var(--bg-inspiration);
+}
+
+.sin{
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+
+.sin:hover{
+    background: var(--bg-sidenotes);
+}
+
+.search{
+    width: 50px;
+    height: 0 auto;
+    padding: 35px 15px 35px 15px;
+}
+
+.search:hover{
+    background: var(--bg-article);
+}

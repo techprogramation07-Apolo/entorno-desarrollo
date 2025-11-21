@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 2</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html" class="link-home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                    class="icon-home"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                    <path
+                        d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z" />
+                </svg></a>
+        </nav>
+    </header>
+    <h1>Lo aprendido al crear mi Hola Mundo</h1>
+    <p>Hoy les contare un poco sobre unas de mis primeras experiencias creando un archivo <strong><abbr
+                title="Hyper Text Markup Language">html</abbr></strong> en <strong><abbr title="Visual Studio Code">VS
+                Code</abbr></strong>.</p>
+
+    <p>ese día aprendi mientras me mostraban donde tenia que guardar mis archivos que la carpeta <strong>htdocs</strong>
+        y el archivo con
+        el
+        nombre <strong>index.<abbr title="Hyper Text Markup Language">html</abbr>.</strong><br>
+        son dirreciones prederteminadas al guardar o buscar documentos o archivos.</p>
+
+    nos explicaron que la base de todo es <strong>(<abbr title="Hyper Text Markup Language">html</abbr>:5)</strong>:
+    <pre><code>
+    !DOCTYPE html
+    html lang="en" <strong>(lenguaje [en/es] de la pagina)</strong>
+    head
+        meta charset="UTF-8"
+        meta name="viewport" content="width=device-width, initial-scale=1.0"
+        title Document /title
+    /head
+    body
+        
+    /body
+    /html
+ </code></pre>
+    <p>y revisar siempre que el <strong>lenguaje (en/es) de la pagina</strong> sea el correcto, que el body es el cuerpo
+        y
+        ahì va todo lo visible para el usuario o cliente, etiquetas basicas de marcado como <strong>(p)</strong> para
+        hacer
+        parrafos,
+        <strong>(h1)</strong> para titulo principal y que contiene del h<sup>1</sup> al h<sup>6</sup> dependiendo del
+        valor
+        del titulo o relevancia. Ejemplo:
+    </p>
+
+    <h1>esto es un h<sup>1</sup></h1>
+    <h2>esto es un h<sup>2</sup></h2>
+    <h3>esto es un h<sup>3</sup></h3>
+    <h4>esto es un h<sup>4</sup></h4>
+    <h5>esto es un h<sup>5</sup></h5>
+    <h6>esto es un h<sup>6</sup></h6>
+    <p>este es un parrafo cuya categoria es <sub>menor ante</sub> un <sup>h1-h6</sup> en el texto</p>
+    <br>
+    <p>tambien nos menciono etiquetas basicas pero interesantes para alguien que quiere aprender de esto como el
+        elemento
+        <strong>(img)</strong> que es añadir imagenes a la pagina, el <strong>(meta)</strong> que es informacion no
+        visible para el usuario pero que los buscadores tienen en cuenta, y la
+        <strong>(strong)</strong> es para poner en negrita y destacar esa palabra. ejemplo:
+    </p>
+    <center><abbr title="elemento img"><img src="../assets/img/cc20463582a35c6b68f57944197fec40.jpg" alt="Darth Vader"
+                height="200" width="350" loading="lazy"></abbr><br></center>
+    <p><strong>estoy marcado con strong</strong> y el meta no me acuerdo muy bien lo que hace pero es fundamental jeje
+    </p>
+    <br>
+    <p>tambien aprendi a colocal espacios con un objetivo <strong>(input)</strong><input type="text"
+            placeholder="Casilla de texto Cerrado" disabled="disabled">
+        <input type="text" placeholder="Casilla de texto abierto"><br>
+        y que hay entidades que son signos como: <strong>(&nbsp;&nbsp; , &amp;, &lt;, &gt;)</strong>
+    </p>
+    <p>Antes se usaba la etiquetas <del><strong>(center)</strong></del> para centrar el texto pero hoy en dia es
+        obsoleta y se puede hacer desde el fichero <ins><strong>(Css)</strong></ins></p>
+    <p>tambien les dejare unos pequeños atajos para su maniobrar al escribir codigo
+    <ul>jejej
+        <li><kbd>Crtl</kbd>+<kbd>S</kbd> para guardar</li>
+        <li><kbd>Crtl</kbd>+<kbd>O</kbd> para abrir archivos</li>
+        <li><kbd>Alt</kbd>+<kbd>Z</kbd> cuadrar el texto</kbd></li>
+        <li><kbd>Crtl</kbd>+<kbd>C</kbd> copiar</li>
+        <li><kbd>Crtl</kbd>+<kbd>V</kbd> pegar</li>
+        <li><kbd>Crtl</kbd>+<kbd>D</kbd> elijes alguna palabra y seleccionara todas las presentes en el archivo</kbd>
+        </li>
+    </ul>
+    </p>
+    <hr><br><br>
+    <address>
+        Email: <a href="mailto:techprogramation.07@4gmail.com">techprogramation.07@4gmail.com</a><br>
+        Telf: <a href="tel:+626863163">626863163</a><br>
+        enlace a <a href="https://www.world-digital.page.gd/?i=1" target="_blank">Hola Mundo</a>
+
+    </address><br><br><br><time datetime="24/10/2025">24/10/2025</time>
+</body>
+
+</html>
